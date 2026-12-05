@@ -1,33 +1,12 @@
-- repo: parrot
-  subrepo: parrot/main
+- repo: kiss_community
+  subrepo: community
   srcname: sc-im
-  binnames:
-    - sc-im
   visiblename: sc-im
-  version: 0.8.4
-  origversion: 0.8.4+ds-1
-  status: outdated
+  version: 0.8.5
+  origversion: null
+  status: newest
   maintainers:
-    - team+math@tracker.debian.org
-    - itzswirlz2020@outlook.com
-    - tar@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: sc-im
-  binnames:
-    - sc-im
-  visiblename: sc-im
-  version: 0.8.4
-  origversion: 0.8.4+ds-1
-  status: outdated
-  maintainers:
-    - team+math@tracker.debian.org
-    - itzswirlz2020@outlook.com
-    - tar@debian.org
-  categories:
-    - misc
+    - cedric@vouivre.org
 - repo: alpine_3_22
   subrepo: community
   srcname: sc-im
@@ -106,18 +85,6 @@
     - omni+alpine@hack.org
   licenses:
     - BSD-4-Clause
-- repo: pkgsrc_2026_2
-  srcname: math/sc-im
-  binname: sc-im
-  visiblename: math/sc-im
-  version: 0.8.4
-  origversion: 0.8.4nb4
-  status: outdated
-  summary: Curses-based spreadsheet program based on sc
-  maintainers:
-    - sjmulder@netbsd.org
-  categories:
-    - math
 - repo: alpine_edge
   subrepo: community
   srcname: sc-im
@@ -301,18 +268,6 @@
     - BSD-4-Clause
   categories:
     - Unspecified
-- repo: pkgsrc_2026_3
-  srcname: math/sc-im
-  binname: sc-im
-  visiblename: math/sc-im
-  version: 0.8.4
-  origversion: 0.8.4nb4
-  status: outdated
-  summary: Curses-based spreadsheet program based on sc
-  maintainers:
-    - sjmulder@netbsd.org
-  categories:
-    - math
 - repo: fedora_43
   subrepo: release
   srcname: sc-im
@@ -454,15 +409,6 @@
     - tar@debian.org
   categories:
     - misc
-- repo: kiss_community
-  subrepo: community
-  srcname: sc-im
-  visiblename: sc-im
-  version: 0.8.5
-  origversion: null
-  status: newest
-  maintainers:
-    - cedric@vouivre.org
 - repo: liguros_stable
   srcname: app-office/sc-im
   visiblename: app-office/sc-im
@@ -588,6 +534,17 @@
     - nix@dotlambda.de
   licenses:
     - BSD-4-Clause
+- repo: nix_stable_26_11
+  srcname: sc-im
+  visiblename: sc-im
+  version: 0.8.5
+  origversion: null
+  status: newest
+  summary: Ncurses spreadsheet program for terminal
+  maintainers:
+    - nix@dotlambda.de
+  licenses:
+    - BSD-4-Clause
 - repo: nix_unstable
   srcname: sc-im
   visiblename: sc-im
@@ -627,6 +584,60 @@
     - BSD-4-Clause
   categories:
     - Productivity/Office/Spreadsheets
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: sc-im
+  binnames:
+    - sc-im
+  visiblename: sc-im
+  version: 0.8.4
+  origversion: 0.8.4+ds-1
+  status: outdated
+  maintainers:
+    - team+math@tracker.debian.org
+    - itzswirlz2020@outlook.com
+    - tar@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: sc-im
+  binnames:
+    - sc-im
+  visiblename: sc-im
+  version: 0.8.4
+  origversion: 0.8.4+ds-1
+  status: outdated
+  maintainers:
+    - team+math@tracker.debian.org
+    - itzswirlz2020@outlook.com
+    - tar@debian.org
+  categories:
+    - misc
+- repo: pkgsrc_2026_2
+  srcname: math/sc-im
+  binname: sc-im
+  visiblename: math/sc-im
+  version: 0.8.4
+  origversion: 0.8.4nb4
+  status: outdated
+  summary: Curses-based spreadsheet program based on sc
+  maintainers:
+    - sjmulder@netbsd.org
+  categories:
+    - math
+- repo: pkgsrc_2026_3
+  srcname: math/sc-im
+  binname: sc-im
+  visiblename: math/sc-im
+  version: 0.8.4
+  origversion: 0.8.4nb4
+  status: outdated
+  summary: Curses-based spreadsheet program based on sc
+  maintainers:
+    - sjmulder@netbsd.org
+  categories:
+    - math
 - repo: pkgsrc_current
   srcname: math/sc-im
   binname: sc-im
@@ -749,6 +760,34 @@
   status: ignored
   maintainers:
     - volkerdi@slackware.com
+- repo: slitaz_i486
+  srcname: sc-im
+  binname: sc-im
+  visiblename: sc-im
+  version: 0.8.5
+  origversion: null
+  status: newest
+  summary: Spreadsheet Calculator Improved.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - BSD
+  categories:
+    - office
+- repo: slitaz_x86_64
+  srcname: sc-im
+  binname: sc-im
+  visiblename: sc-im
+  version: 0.8.5
+  origversion: null
+  status: newest
+  summary: Spreadsheet Calculator Improved.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - BSD
+  categories:
+    - office
 - repo: solus
   srcname: sc-im
   binname: sc-im
