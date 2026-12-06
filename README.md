@@ -46,30 +46,12 @@ Total: **55,622** lines of code across **165** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 3 | 7 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 3 | 7 |
-| last180d | 2026-06-08 | 0 | 3 | 1 | 3 | 5 | 19 |
-| 360d | 2025-12-10 | 0 | 3 | 3 | 8 | 15 | 32 |
-| last720d | 2024-12-15 | 1 | 4 | 8 | 20 | 36 | 82 |
-
-## Distribution status
-
-Reported by **77** distros on [repology.org](https://repology.org/project/sc-im). **47** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.8.5` | ✅ latest |
-| Debian 14 | `0.8.5` | ✅ latest |
-| Debian 13 | `0.8.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.8.5` | ✅ latest |
-| Ubuntu 24.04 LTS | `0.8.3` | ⚠️ outdated |
-| Homebrew | `0.8.5` | ✅ latest |
-| Fedora rawhide | `0.8.5` | ✅ latest |
-| Nix unstable | `0.8.5` | ✅ latest |
-| Void | `0.8.5` | ✅ latest |
-| Alpine edge | `0.8.5` | ✅ latest |
-| openSUSE Tumbleweed | `0.8.5` | ✅ latest |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 3 | 7 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 3 | 7 |
+| last180d | 2026-06-09 | 0 | 3 | 1 | 3 | 5 | 19 |
+| 360d | 2025-12-11 | 0 | 3 | 3 | 8 | 15 | 32 |
+| last720d | 2024-12-16 | 1 | 4 | 8 | 20 | 36 | 82 |
 
 ## Improve this data
 
@@ -80,4 +62,4 @@ Install metadata for sc-im lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:56:07Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:56:00Z._
