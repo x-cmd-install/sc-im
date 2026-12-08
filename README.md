@@ -36,7 +36,7 @@ Total: **55,622** lines of code across **165** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,727 · **Forks**: 236 · **Open issues**: 667 · **Contributors**: 60
+- **Stars**: 5,729 · **Forks**: 237 · **Open issues**: 667 · **Contributors**: 60
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **55,622** lines of code across **165** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 3 | 7 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 3 | 7 |
-| last180d | 2026-06-09 | 0 | 3 | 1 | 3 | 5 | 19 |
-| 360d | 2025-12-11 | 0 | 3 | 3 | 8 | 15 | 32 |
-| last720d | 2024-12-16 | 1 | 4 | 8 | 20 | 36 | 82 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 3 | 7 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 3 | 7 |
+| last180d | 2026-06-11 | 0 | 3 | 1 | 3 | 5 | 19 |
+| 360d | 2025-12-13 | 0 | 3 | 3 | 8 | 15 | 27 |
+| last720d | 2024-12-18 | 1 | 4 | 8 | 20 | 35 | 79 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for sc-im lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:56:00Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:13:16Z._
