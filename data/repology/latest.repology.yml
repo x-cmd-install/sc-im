@@ -1,91 +1,3 @@
-- repo: nix_stable_25_05
-  srcname: sc-im
-  visiblename: sc-im
-  version: 0.8.4
-  origversion: null
-  status: outdated
-  summary: Ncurses spreadsheet program for terminal
-  maintainers:
-    - rschuetz17@gmail.com
-  licenses:
-    - BSD-4-Clause
-- repo: pkgsrc_current
-  srcname: math/sc-im
-  binname: sc-im
-  visiblename: math/sc-im
-  version: 0.8.4
-  origversion: 0.8.4nb5
-  status: outdated
-  summary: Curses-based spreadsheet program based on sc
-  maintainers:
-    - sjmulder@netbsd.org
-  categories:
-    - math
-- repo: pld
-  srcname: sc-im
-  visiblename: sc-im
-  version: 0.8.5
-  origversion: 0.8.5-1
-  status: newest
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: sc-im
-  binnames:
-    - sc-im
-  visiblename: sc-im
-  version: 0.8.4
-  origversion: 0.8.4+ds-1
-  status: outdated
-  maintainers:
-    - team+math@tracker.debian.org
-    - itzswirlz2020@outlook.com
-    - tar@debian.org
-  categories:
-    - math
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: sc-im
-  binnames:
-    - sc-im
-  visiblename: sc-im
-  version: 0.8.2
-  origversion: 0.8.2+ds-1
-  status: outdated
-  maintainers:
-    - team+math@tracker.debian.org
-    - itzswirlz2020@outlook.com
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: sc-im
-  binnames:
-    - sc-im
-  visiblename: sc-im
-  version: 0.8.4
-  origversion: 0.8.4+ds-1
-  status: outdated
-  maintainers:
-    - team+math@tracker.debian.org
-    - itzswirlz2020@outlook.com
-    - tar@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: sc-im
-  binnames:
-    - sc-im
-  visiblename: sc-im
-  version: 0.8.5
-  origversion: 0.8.5+ds-2
-  status: newest
-  maintainers:
-    - team+math@tracker.debian.org
-    - itzswirlz2020@outlook.com
-    - tar@debian.org
-  categories:
-    - misc
 - repo: slackware_15_0
   subrepo: slackware
   binname: sc-im
@@ -122,6 +34,33 @@
   status: newest
   maintainers:
     - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: sc-im
+  visiblename: sc-im
+  version: 20210927_64b1a41
+  origversion: null
+  status: ignored
+  maintainers:
+    - volkerdi@slackware.com
+- repo: pkgsrc_current
+  srcname: math/sc-im
+  binname: sc-im
+  visiblename: math/sc-im
+  version: 0.8.4
+  origversion: 0.8.4nb5
+  status: outdated
+  summary: Curses-based spreadsheet program based on sc
+  maintainers:
+    - sjmulder@netbsd.org
+  categories:
+    - math
+- repo: pld
+  srcname: sc-im
+  visiblename: sc-im
+  version: 0.8.5
+  origversion: 0.8.5-1
+  status: newest
 - repo: alpine_3_22
   subrepo: community
   srcname: sc-im
@@ -148,6 +87,21 @@
     - cielesti@protonmail.com
   licenses:
     - BSD-4-Clause
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: sc-im
+  binnames:
+    - sc-im
+  visiblename: sc-im
+  version: 0.8.4
+  origversion: 0.8.4+ds-1
+  status: outdated
+  maintainers:
+    - team+math@tracker.debian.org
+    - itzswirlz2020@outlook.com
+    - tar@debian.org
+  categories:
+    - math
 - repo: alpine_3_23
   subrepo: community
   srcname: sc-im
@@ -292,15 +246,20 @@
     - mithicspirit@aur
   licenses:
     - BSD
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: sc-im
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: sc-im
+  binnames:
+    - sc-im
   visiblename: sc-im
-  version: 20210927_64b1a41
-  origversion: null
-  status: ignored
+  version: 0.8.2
+  origversion: 0.8.2+ds-1
+  status: outdated
   maintainers:
-    - volkerdi@slackware.com
+    - team+math@tracker.debian.org
+    - itzswirlz2020@outlook.com
+  categories:
+    - misc
 - repo: debian_13
   subrepo: trixie/main
   srcname: sc-im
@@ -376,17 +335,6 @@
     - tar@debian.org
   categories:
     - misc
-- repo: nix_stable_24_11
-  srcname: sc-im
-  visiblename: sc-im
-  version: 0.8.4
-  origversion: null
-  status: outdated
-  summary: Ncurses spreadsheet program for terminal
-  maintainers:
-    - rschuetz17@gmail.com
-  licenses:
-    - BSD-4-Clause
 - repo: fedora_40
   subrepo: updates
   srcname: sc-im
@@ -459,6 +407,17 @@
     - BSD-4-Clause
   categories:
     - Unspecified
+- repo: nix_unstable
+  srcname: sc-im
+  visiblename: sc-im
+  version: 0.8.5
+  origversion: null
+  status: newest
+  summary: Ncurses spreadsheet program for terminal
+  maintainers:
+    - nix@dotlambda.de
+  licenses:
+    - BSD-4-Clause
 - repo: fedora_44
   subrepo: release
   srcname: sc-im
@@ -501,6 +460,21 @@
     - BSD-4-Clause
   categories:
     - Unspecified
+- repo: raspbian_stable
+  subrepo: main
+  srcname: sc-im
+  binnames:
+    - sc-im
+  visiblename: sc-im
+  version: 0.8.4
+  origversion: 0.8.4+ds-1
+  status: outdated
+  maintainers:
+    - team+math@tracker.debian.org
+    - itzswirlz2020@outlook.com
+    - tar@debian.org
+  categories:
+    - misc
 - repo: freebsd
   srcname: math/sc-im
   binname: sc-im
@@ -676,6 +650,28 @@
     - rschuetz17@gmail.com
   licenses:
     - BSD-4-Clause
+- repo: nix_stable_24_11
+  srcname: sc-im
+  visiblename: sc-im
+  version: 0.8.4
+  origversion: null
+  status: outdated
+  summary: Ncurses spreadsheet program for terminal
+  maintainers:
+    - rschuetz17@gmail.com
+  licenses:
+    - BSD-4-Clause
+- repo: nix_stable_25_05
+  srcname: sc-im
+  visiblename: sc-im
+  version: 0.8.4
+  origversion: null
+  status: outdated
+  summary: Ncurses spreadsheet program for terminal
+  maintainers:
+    - rschuetz17@gmail.com
+  licenses:
+    - BSD-4-Clause
 - repo: nix_stable_25_11
   srcname: sc-im
   visiblename: sc-im
@@ -709,17 +705,17 @@
     - nix@dotlambda.de
   licenses:
     - BSD-4-Clause
-- repo: nix_unstable
+- repo: yacp
   srcname: sc-im
+  binnames:
+    - sc-im
   visiblename: sc-im
   version: 0.8.5
   origversion: null
   status: newest
-  summary: Ncurses spreadsheet program for terminal
-  maintainers:
-    - nix@dotlambda.de
-  licenses:
-    - BSD-4-Clause
+  summary: Spreadsheet Calculator Improvised
+  categories:
+    - Math
 - repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: sc-im
@@ -802,6 +798,21 @@
     - sjmulder@netbsd.org
   categories:
     - math
+- repo: raspbian_testing
+  subrepo: main
+  srcname: sc-im
+  binnames:
+    - sc-im
+  visiblename: sc-im
+  version: 0.8.5
+  origversion: 0.8.5+ds-2
+  status: newest
+  maintainers:
+    - team+math@tracker.debian.org
+    - itzswirlz2020@outlook.com
+    - tar@debian.org
+  categories:
+    - misc
 - repo: slitaz_i486
   srcname: sc-im
   binname: sc-im
@@ -981,6 +992,30 @@
     - tar@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: sc-im
+  binname: sc-im
+  visiblename: sc-im
+  version: 0.8.5
+  origversion: 0.8.5-1
+  status: newest
+  summary: A ncurses vim-like terminal spreadsheet program, based on SC
+  maintainers:
+    - blackthorne@aur
+  licenses:
+    - BSD-4-clause
+- repo: vaur
+  srcname: sc-im-git
+  binname: sc-im-git
+  visiblename: sc-im-git
+  version: latest
+  origversion: latest-3
+  status: rolling
+  summary: A spreadsheet program based on SC
+  maintainers:
+    - mithicspirit@aur
+  licenses:
+    - BSD
 - repo: void_x86_64
   subrepo: x86_64
   srcname: sc-im
@@ -1004,14 +1039,3 @@
   summary: A spreadsheet program based on SC
   maintainers:
     - wonkru-dev@proton.me
-- repo: yacp
-  srcname: sc-im
-  binnames:
-    - sc-im
-  visiblename: sc-im
-  version: 0.8.5
-  origversion: null
-  status: newest
-  summary: Spreadsheet Calculator Improvised
-  categories:
-    - Math
