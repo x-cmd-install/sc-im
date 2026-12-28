@@ -46,22 +46,40 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,735 · **Forks**: 236 · **Open issues**: 668 · **Contributors**: 60
+- **Stars**: 5,738 · **Forks**: 238 · **Open issues**: 668 · **Contributors**: 60
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 154 · **Open PRs**: 19 · **Closed issues**: 570 · **Open issues**: 98 · **Commits**: 1600
+- **Releases**: 13 · **Merged PRs**: 155 · **Open PRs**: 20 · **Closed issues**: 587 · **Open issues**: 81 · **Commits**: 1600
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 2 | 1 | 2 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 2 | 1 | 3 | 7 |
-| last180d | 2026-06-30 | 0 | 3 | 3 | 3 | 4 | 17 |
-| 360d | 2026-01-01 | 0 | 3 | 5 | 9 | 15 | 27 |
-| last720d | 2025-01-06 | 1 | 4 | 9 | 21 | 34 | 77 |
+| 30d | 2026-11-28 | 0 | 1 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 1 | 3 | 1 | 2 | 0 |
+| 90d | 2026-09-29 | 0 | 1 | 3 | 2 | 2 | 7 |
+| last180d | 2026-07-01 | 0 | 4 | 4 | 5 | 2 | 17 |
+| 360d | 2026-01-02 | 0 | 4 | 6 | 13 | 11 | 27 |
+| last720d | 2025-01-07 | 1 | 5 | 10 | 30 | 25 | 77 |
+
+## Distribution status
+
+Reported by **82** distros on [repology.org](https://repology.org/project/sc-im). **51** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.8.5` | ✅ latest |
+| Debian 14 | `0.8.5` | ✅ latest |
+| Debian 13 | `0.8.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.8.5` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.8.3` | ⚠️ outdated |
+| Homebrew | `0.8.5` | ✅ latest |
+| Fedora rawhide | `0.8.5` | ✅ latest |
+| Nix unstable | `0.8.5` | ✅ latest |
+| Void | `0.8.5` | ✅ latest |
+| Alpine edge | `0.8.5` | ✅ latest |
+| openSUSE Tumbleweed | `0.8.5` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +90,4 @@ Install metadata for sc-im lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:52:51Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:46:22Z._
