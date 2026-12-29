@@ -50,36 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 155 · **Open PRs**: 20 · **Closed issues**: 587 · **Open issues**: 81 · **Commits**: 1600
+- **Releases**: 13 · **Merged PRs**: 155 · **Open PRs**: 18 · **Closed issues**: 592 · **Open issues**: 76 · **Commits**: 1600
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 1 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-29 | 0 | 1 | 3 | 1 | 2 | 0 |
-| 90d | 2026-09-29 | 0 | 1 | 3 | 2 | 2 | 7 |
-| last180d | 2026-07-01 | 0 | 4 | 4 | 5 | 2 | 17 |
-| 360d | 2026-01-02 | 0 | 4 | 6 | 13 | 11 | 27 |
-| last720d | 2025-01-07 | 1 | 5 | 10 | 30 | 25 | 77 |
-
-## Distribution status
-
-Reported by **82** distros on [repology.org](https://repology.org/project/sc-im). **51** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.8.5` | ✅ latest |
-| Debian 14 | `0.8.5` | ✅ latest |
-| Debian 13 | `0.8.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.8.5` | ✅ latest |
-| Ubuntu 24.04 LTS | `0.8.3` | ⚠️ outdated |
-| Homebrew | `0.8.5` | ✅ latest |
-| Fedora rawhide | `0.8.5` | ✅ latest |
-| Nix unstable | `0.8.5` | ✅ latest |
-| Void | `0.8.5` | ✅ latest |
-| Alpine edge | `0.8.5` | ✅ latest |
-| openSUSE Tumbleweed | `0.8.5` | ✅ latest |
+| 30d | 2026-11-29 | 0 | 1 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-30 | 0 | 1 | 2 | 2 | 1 | 0 |
+| 90d | 2026-09-30 | 0 | 1 | 2 | 3 | 1 | 7 |
+| last180d | 2026-07-02 | 0 | 4 | 3 | 6 | 1 | 17 |
+| 360d | 2026-01-03 | 0 | 4 | 5 | 14 | 10 | 27 |
+| last720d | 2025-01-08 | 1 | 5 | 9 | 33 | 22 | 77 |
 
 ## Improve this data
 
@@ -90,4 +72,4 @@ Install metadata for sc-im lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:46:22Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:18:39Z._
