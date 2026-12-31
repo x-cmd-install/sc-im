@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,739 · **Forks**: 237 · **Open issues**: 668 · **Contributors**: 62
+- **Stars**: 5,738 · **Forks**: 237 · **Open issues**: 668 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 155 · **Open PRs**: 18 · **Closed issues**: 606 · **Open issues**: 62 · **Commits**: 1666
+- **Releases**: 14 · **Merged PRs**: 155 · **Open PRs**: 18 · **Closed issues**: 618 · **Open issues**: 50 · **Commits**: 1666
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 1 | 2 | 1 | 0 | 65 |
-| last60d | 2026-10-31 | 1 | 1 | 2 | 3 | 0 | 65 |
-| 90d | 2026-10-01 | 1 | 1 | 2 | 4 | 0 | 72 |
-| last180d | 2026-07-03 | 1 | 4 | 3 | 7 | 0 | 82 |
-| 360d | 2026-01-04 | 1 | 4 | 5 | 23 | 1 | 92 |
-| last720d | 2025-01-09 | 2 | 5 | 9 | 44 | 11 | 143 |
+| 30d | 2026-12-01 | 1 | 1 | 2 | 1 | 0 | 65 |
+| last60d | 2026-11-01 | 1 | 1 | 2 | 3 | 0 | 65 |
+| 90d | 2026-10-02 | 1 | 1 | 2 | 4 | 0 | 72 |
+| last180d | 2026-07-04 | 1 | 4 | 3 | 7 | 0 | 82 |
+| 360d | 2026-01-05 | 1 | 4 | 5 | 23 | 1 | 92 |
+| last720d | 2025-01-10 | 2 | 5 | 9 | 46 | 9 | 143 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for sc-im lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:39:12Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:34:01Z._
