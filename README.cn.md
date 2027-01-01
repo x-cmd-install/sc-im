@@ -30,7 +30,7 @@ x install sc-im
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 3/27 approved changesets -- score normalized to 1
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -46,22 +46,40 @@ x install sc-im
 
 ## 流行度
 
-- **Star**: 5,738 · **Fork**: 237 · **开放 issue**: 668 · **贡献者**: 62
+- **Star**: 5,737 · **Fork**: 237 · **开放 issue**: 668 · **贡献者**: 62
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 155 · **开放 PR**: 18 · **已关闭 issue**: 618 · **开放 issue**: 50 · **提交数**: 1666
+- **发布数**: 14 · **已合并 PR**: 155 · **开放 PR**: 18 · **已关闭 issue**: 638 · **开放 issue**: 30 · **提交数**: 1666
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 1 | 2 | 1 | 0 | 65 |
-| last60d | 2026-11-01 | 1 | 1 | 2 | 3 | 0 | 65 |
-| 90d | 2026-10-02 | 1 | 1 | 2 | 4 | 0 | 72 |
-| last180d | 2026-07-04 | 1 | 4 | 3 | 7 | 0 | 82 |
-| 360d | 2026-01-05 | 1 | 4 | 5 | 23 | 1 | 92 |
-| last720d | 2025-01-10 | 2 | 5 | 9 | 46 | 9 | 143 |
+| 30d | 2026-12-02 | 1 | 1 | 2 | 1 | 0 | 65 |
+| last60d | 2026-11-02 | 1 | 1 | 2 | 3 | 0 | 65 |
+| 90d | 2026-10-03 | 1 | 1 | 2 | 4 | 0 | 72 |
+| last180d | 2026-07-05 | 1 | 4 | 2 | 7 | 0 | 82 |
+| 360d | 2026-01-06 | 1 | 4 | 5 | 23 | 1 | 92 |
+| last720d | 2025-01-11 | 2 | 5 | 8 | 52 | 3 | 143 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/sc-im) 上共有 **83** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**62** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.8.5` | 🪦 legacy |
+| Debian 14 | `0.8.5` | ⚠️ outdated |
+| Debian 13 | `0.8.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.8.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.8.3` | ⚠️ outdated |
+| Homebrew | `0.8.6` | ✅ latest |
+| Fedora rawhide | `0.8.5` | ⚠️ outdated |
+| Nix unstable | `0.8.6` | ✅ latest |
+| Void | `0.8.5` | ⚠️ outdated |
+| Alpine edge | `0.8.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.8.5` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -72,4 +90,4 @@ sc-im 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:34:01Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:02:39Z._
